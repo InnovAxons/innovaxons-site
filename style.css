@@ -382,21 +382,6 @@
     }
   }
 
-  .hero-eyebrow {
-    display: inline-flex;
-    align-items: center;
-    gap: 0.5rem;
-    padding-block: 0.3rem;
-    padding-inline: 0.85rem;
-    border-radius: 999px;
-    background-color: var(--brand-tint);
-    color: var(--brand);
-    font-size: 0.875rem;
-    font-weight: 600;
-    margin-block-end: 1rem;
-    border: 1px solid color-mix(in oklab, var(--brand) 25%, transparent);
-  }
-
   .hero-lead {
     margin-block-start: 1.1rem;
     max-inline-size: 58ch;
