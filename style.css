@@ -531,22 +531,12 @@
   }
 
   .app-icon {
-    inline-size: 2.75rem;
-    block-size: 2.75rem;
-    border-radius: 0.7rem;
-    display: grid;
-    place-items: center;
+    inline-size: 3.25rem;
+    block-size: 3.25rem;
+    border-radius: 0.75rem;
+    object-fit: cover;
+    border: 1px solid var(--border);
     flex-shrink: 0;
-  }
-
-  .app-card--autocare .app-icon {
-    background-color: var(--autocare-tint);
-    color: var(--autocare-accent);
-  }
-
-  .app-card--salaty .app-icon {
-    background-color: var(--salaty-tint);
-    color: var(--salaty-accent);
   }
 
   .app-subtitle {
